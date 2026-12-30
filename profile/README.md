@@ -1,4 +1,4 @@
-![Lokaah. A lab of your own.](https://raw.githubusercontent.com/lokaah-ai/.github/main/profile/assets/lokaah-lab.png)
+![Lokaah. A lab of your own.](https://raw.githubusercontent.com/lokaah-ai/.github/main/profile/assets/orbit.png)
 
 What can one person discover with a laptop, a few hours of GPU time, and a question they can’t shake?
 
