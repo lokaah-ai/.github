@@ -1,15 +1,13 @@
-![Lokaah. A lab of your own.](https://raw.githubusercontent.com/lokaah-ai/.github/main/profile/assets/orbit.png)
+![Can AI do science?](https://raw.githubusercontent.com/lokaah-ai/.github/main/profile/assets/science.png)
 
-What can one person discover with a laptop, a few hours of GPU time, and a question they can’t shake?
+## Can it learn to do better science?
 
-At **Lokaah**, we build open-source tools that help people and AI agents do research.
+At Lokaah, our mission is to build AI systems that make discoveries and improve how they make them.
 
-## What we’re building
+**Autonomous discovery**  
+Can an AI propose a hypothesis, design a test, and change its mind when the evidence goes against it?
 
-- **Connected knowledge** · Follow a claim across documents and trace it back to the original evidence.
-- **Experimentation** · Turn a hunch into a test and keep a record of what worked, what failed, and why.
-- **Compute** · Run experiments across your own machines and cloud accounts, with control over what leaves your laptop and how much you spend.
+**Recursive self-improvement**  
+Can it spot a flaw in its own research process, fix it, and show that the fix helps on a new problem?
 
-Each tool should be useful on its own. Together, they should give one person the reach of a small research team.
-
-[Explore the knowledge graph at lokaah.ai](https://lokaah.ai/)
+We could give both versions the same compute budget and a research question neither has seen. Which one produces findings that others can reproduce?
