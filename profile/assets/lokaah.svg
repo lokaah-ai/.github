@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-96 -96 192 192" width="512" height="512">
+  <title>Lokaah compass</title>
+  <rect x="-96" y="-96" width="192" height="192" fill="#16130F"/>
+  <g stroke="#F5EDE0" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M-45-45H-18V-52H-10V-60L0-68 10-60V-52H18V-45H45V-18H52V-10H60L68 0 60 10H52V18H45V45H18V52H10V60L0 68 -10 60V52H-18V45H-45V18H-52V10H-60L-68 0 -60-10H-52V-18H-45Z"/>
+    <path d="M0-68V-58M0-42V-12M0 12V42M0 58V68M-68 0H-58M-42 0H-12M12 0H42M58 0H68"/>
+  </g>
+  <g fill="#F5EDE0">
+    <circle r="7"/>
+    <circle cy="-68" r="6"/><circle cx="68" r="6"/>
+    <circle cy="68" r="6"/><circle cx="-68" r="6"/>
+    <circle cx="-45" cy="-45" r="5"/><circle cx="45" cy="-45" r="5"/>
+    <circle cx="45" cy="45" r="5"/><circle cx="-45" cy="45" r="5"/>
+  </g>
+</svg>
