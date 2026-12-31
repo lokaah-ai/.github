@@ -10,4 +10,12 @@ Can an AI propose a hypothesis, design a test, and change its mind when the evid
 **Recursive self-improvement**  
 Can it spot a flaw in its own research process, fix it, and show that the fix helps on a new problem?
 
-We could give both versions the same compute budget and a research question neither has seen. Which one produces findings that others can reproduce?
+Give the original and revised agents the same compute budget and a question neither has seen. Which one produces findings that others can reproduce?
+
+## Open source
+
+<img src="https://raw.githubusercontent.com/lokaah-ai/computegrid/main/docs/assets/computegrid.svg" alt="" width="26" height="26" align="absmiddle"> **[ComputeGrid](https://github.com/lokaah-ai/computegrid)** · Alpha
+
+Did the model improve, or did we get lucky with the random seed? ComputeGrid lets a coding agent repeat an experiment with different seeds on your computer and in cloud accounts you approve. You can trace each result back to the inputs that produced it.
+
+[Try the local CPU example](https://github.com/lokaah-ai/computegrid#try-it-on-your-computer)
